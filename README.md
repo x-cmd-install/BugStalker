@@ -46,12 +46,12 @@ Total: **67,255** lines of code across **269** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 1 | 0 | 1 | 0 | 2 |
-| last60d | 2026-09-29 | 2 | 2 | 0 | 2 | 1 | 4 |
-| 90d | 2026-08-30 | 2 | 2 | 0 | 2 | 1 | 4 |
-| last180d | 2026-06-01 | 4 | 5 | 0 | 5 | 1 | 10 |
-| 360d | 2025-12-03 | 12 | 31 | 0 | 19 | 7 | 89 |
-| last720d | 2024-12-08 | 21 | 64 | 0 | 44 | 13 | 231 |
+| 30d | 2026-10-30 | 1 | 1 | 0 | 1 | 0 | 2 |
+| last60d | 2026-09-30 | 2 | 2 | 0 | 2 | 1 | 4 |
+| 90d | 2026-08-31 | 2 | 2 | 0 | 2 | 1 | 4 |
+| last180d | 2026-06-02 | 4 | 5 | 0 | 5 | 1 | 10 |
+| 360d | 2025-12-04 | 12 | 31 | 0 | 19 | 7 | 89 |
+| last720d | 2024-12-09 | 21 | 64 | 0 | 44 | 13 | 231 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for BugStalker lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:01:55Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:23:54Z._
